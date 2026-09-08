@@ -6,10 +6,12 @@ NeoEmployee baut custom AI Agenten, die Mitarbeiterfähigkeiten in Unternehmen e
 
 ## Pfadkonventionen
 
-- Rohes Feedback kommt aus `input/raw_feedback/`
+- Beispiel-Inputs liegen in `input/`
+- Rohes Feedback liegt in `input/raw_feedback/`
 - Kontext-Dateien liegen in `context/`
+- Eigene Skripte liegen in `scripts/`
+- Skills liegen in `.claude/skills/`, Agenten in `.claude/agents/`
 - Alle Outputs landen in `output/`
-- Skills liegen in `.claude/skills/`, Agents in `.claude/agents/`
 
 ## Sprache
 
@@ -21,6 +23,10 @@ Keine Spekulation. Nur was in den Daten steht. Jede Aussage muss auf eine Quelld
 
 ## Kurs starten
 
-Sobald der Nutzer "starte den Kurs", "los geht's", "weiter" oder ähnliches sagt — führe `/kurs` aus. Starte ohne Vorrede.
+Sobald der Nutzer "starte den Kurs", "los geht's" oder ähnliches sagt — führe `/kurs` aus. Starte ohne Vorrede.
 
-Sobald der Nutzer "starte den MCP-Kurs", "MCP-Kurs", "kurs-mcp" oder ähnliches sagt — führe `/kurs-mcp` aus. Starte ohne Vorrede.
+Sobald der Nutzer "starte den Marketing-Kurs", "Marketing-Kurs" oder ähnliches sagt — führe `/kurs-marketing` aus. Starte ohne Vorrede.
+
+Sobald der Nutzer "starte den MCP-Kurs", "kurs-mcp" oder ähnliches sagt — führe `/kurs-mcp` aus. Starte ohne Vorrede.
+
+Sagt der Nutzer nur "weiter", führe den zuletzt gestarteten Kurs fort.
