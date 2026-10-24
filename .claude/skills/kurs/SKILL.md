@@ -32,7 +32,7 @@ Schau dir jetzt die Struktur an:
 
 1. Lies `CLAUDE.md` — was definiert NeoEmployee als Qualitätsstandard?
 2. Öffne `.claude/skills/feedback-synthesizer/SKILL.md` — wie ist ein Skill aufgebaut?
-3. Öffne `.claude/agents/pattern-agent.md` — wie orchestriert ein Agent mehrere Skills?
+3. Öffne `.claude/agents/pattern-decision.md` — wie orchestriert ein Agent mehrere Skills? Daneben liegen zwei Geschwister: `pattern-minimal.md` (dasselbe in sechs Zeilen) und `pattern-agent.md` (die erste, kaputte Fassung — nur zum Anschauen, was in `fixes.md` dazu steht).
 
 Achte auf die Frontmatter-Felder (`allowed-tools`, `disable-model-invocation`, `name`, `description`). Diese kontrollieren was Claude darf und wie der Skill/Agent gefunden wird.
 
@@ -42,18 +42,20 @@ Sag "weiter" für Schritt 3.
 
 ---
 
-## Schritt 3: Pattern Agent starten
+## Schritt 3: Agent starten
 
 Starte jetzt den Agenten:
 
-> "Starte den pattern-agent"
+> "Starte den pattern-decision"
+
+Falls er nach dem ersten Skill stehen bleibt und den Zwischenstand für sein Endergebnis hält (das ist im Test einmal passiert), sag: "Mach weiter mit den beiden anderen Skills." Wer es ohne Umweg will, startet stattdessen den sechszeiligen `pattern-minimal` — er kommt zum selben Ergebnis, schreibt aber kein Debug-Log.
 
 Beobachte was passiert:
 - Welche Skills werden nacheinander aufgerufen?
 - In welcher Reihenfolge entstehen die Output-Dateien?
 - Was gibt der Agent am Ende als Zusammenfassung aus?
 
-Schau in `output/` während der Agent läuft. Die Dateien entstehen sequenziell: erst `01_clusters_YYYYMMDD_HHMM.md`, dann `02_scored_YYYYMMDD_HHMM.md`, dann `03_decision_brief_YYYYMMDD_HHMM.md`.
+Schau in `output/` während der Agent läuft. Die Dateien entstehen sequenziell: erst `01_clusters_YYYYMMDD_HHMM.md`, dann `02_scored_YYYYMMDD_HHMM.md`, dann `03_decision_brief_YYYYMMDD_HHMM.md`. Der pattern-decision schreibt dazu `debug_YYYYMMDD_HHMM.md` — dort siehst du, wann welcher Skill gelaufen ist.
 
 Sag "weiter" sobald alle drei Dateien in `output/` liegen.
 
@@ -94,9 +96,9 @@ Sag "weiter" für Schritt 5.
 - **Nächste Schritte** — Was müsste in den nächsten 2 Wochen passieren?
 - **Stakeholder-Auswirkungen** — Wen betrifft diese Entscheidung wie?
 
-Editiere die Datei direkt. Dann starte den pattern-agent neu:
+Editiere die Datei direkt. Dann starte den Agenten neu:
 
-> "Starte den pattern-agent"
+> "Starte den pattern-decision"
 
 Vergleiche den neuen `output/03_decision_brief.md` mit dem alten. Was hat sich verändert?
 
