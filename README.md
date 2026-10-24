@@ -1,15 +1,8 @@
-# Woche 3: Script vs. Skill vs. Agent
+# Woche 3: Das Handwerk rund um Claude Code
 
-Diese Woche lernst du, wie aus einer einmaligen Bitte an deinen Agenten etwas Zuverlässiges wird — etwas, das beim zehnten Mal genauso gut läuft wie beim ersten. Der Weg dahin hat fünf Stufen: **Prompt** — du fragst einmal, im Chat. **Skript** — du speicherst die Bitte als Datei, damit sie beim nächsten Mal genauso läuft. **Skill** — die Datei bekommt einen festen Namen und ein festes Format, sodass jeder im Team sie aufrufen kann. **Agent** — mehrere Skills werden zu einem Ablauf verkettet, der selbst entscheidet und dir nur das Ergebnis zeigt. **Flow** — dieselben Skills, aber von dir selbst geführt: du siehst jedes Zwischenergebnis und greifst ein, wo es nötig ist. Keine Stufe ist besser als eine andere: Ein Prompt ist nicht die Vorstufe von etwas Höherem, und ein Agent ist nicht das Ziel. Es geht darum, herauszufinden, welche Stufe zu deiner eigenen nächsten Aufgabe passt.
+Diese Woche geht es um das Handwerk rund um Claude Code: wie Claude an deine Mails, Kalender, Tickets und Dokumente kommt (Konnektoren, MCP), wie du eine Session von unterwegs steuerst, welche eingebauten Befehle den Alltag ausmachen, was regelmäßig von allein laufen kann und wie alles nach deiner Firma aussieht. Die Lektionen dazu stehen auf der Lernplattform. In diesem Ordner liegen die Kurse zum Mitmachen — ein Ordner für die ganze Woche.
 
-Du gehst diese Leiter zweimal durch, an derselben Art von Aufgabe bei NeoEmployee, nur mit unterschiedlichen Hauptfiguren. Mika arbeitet im Produktmanagement und macht aus einer Anforderung erst Umsetzungsvarianten, dann User Stories. Lena arbeitet im Marketing und macht aus einem Briefing erst Kernbotschaften, dann Kanaltexte. Beide Geschichten durchlaufen dieselben fünf Stufen — nur die Aufgabe und die Rolle sind verschieden.
-
-## Für wen welcher Kurs
-
-- **Product Manager:** `/kurs` — Mikas Geschichte.
-- **Alle anderen Rollen, besonders Marketing:** `/kurs-marketing` — Lenas Geschichte.
-
-Beide Kurse sind dieselbe Leiter, nur mit einer anderen Aufgabe. Am Ende jedes Kurses ist der jeweils andere die Zugabe — probier ihn aus, wenn du sehen willst, wie sich dieselben fünf Stufen aus einer fremden Rolle anfühlen.
+Wer tief will, kann tief gehen: Am Ende der Woche gibt es zwei optionale Teile. Beide sind auf der Lernplattform im Titel mit „Optional" markiert.
 
 ## Voraussetzungen
 
@@ -26,21 +19,46 @@ Beide Kurse sind dieselbe Leiter, nur mit einer anderen Aufgabe. Am Ende jedes K
 3. Den entpackten Ordner öffnen — den, in dem direkt die Datei `CLAUDE.md` liegt, nicht eine Ebene darüber.
 4. Claude Code in diesem Ordner starten — im Terminal mit dem Befehl `claude`, in Cursor über das eingebaute Terminal genauso, oder in der Claude-Desktop-App über den Code-Reiter.
 
-## Kurs starten
+## Was in diesem Ordner liegt — in der Reihenfolge der Woche
 
-**Product Management — Mikas Geschichte:**
-```
-/kurs
-```
-Oder sag einfach: "starte den Kurs" oder "los geht's".
+### 1. MCP-Kurs: externe Dienste einbinden
 
-**Marketing — Lenas Geschichte:**
-```
-/kurs-marketing
-```
-Oder sag: "starte den Marketing-Kurs".
+Gehört zur Lektion „Claude verbinden, Context sammeln: Konnektoren, MCPs, Python-Skripte".
 
-Während des Kurses kannst du jederzeit:
+```
+starte den MCP-Kurs
+```
+
+Was MCP ist, wann MCP und wann direkter API-Zugriff, Konnektoren in der Desktop-App, ein eigener Skill, der auf Slack, Gmail oder deinen Kalender zugreift, und wie man einen MCP-Server direkt konfiguriert. In Firmenumgebungen ist oft nicht alles freigegeben — dann lies die Schritte trotzdem durch, das Muster bleibt dasselbe.
+
+Die übrigen Themen der Woche (Fernbedienung, Kommandos und Modi, Routinen, Claude Design) brauchen keinen Kurs — dafür gibt es Lektion und Video.
+
+### 2. Optional: Agent und Regie — Mikas Leiter ab Schritt 5
+
+In Woche 2 bist du mit Mika die ersten Stufen gegangen: **Prompt** (einmal im Chat fragen), **Skript** (die Bitte als Datei speichern), **Skill** (`/ausbauvarianten` und `/stories` von Hand verketten) und dein **eigener Skill**. Hier geht es mit den letzten beiden Stufen weiter:
+
+- **Schritt 5 — Agent:** Der `varianten-agent` verkettet `/ausbauvarianten` und `/stories` selbst und wählt dabei selbst eine Variante. Du bekommst nur die fertigen Stories — welche Variante gewählt wurde, siehst du nicht.
+- **Schritt 6 — Regie:** Dieselben zwei Skills, aber du siehst die Varianten, wählst selbst und schreibst diesen Ablauf am Ende als eigenen Skill auf.
+- **Schritt 7 — Wo stehst du?** Drei Fragen zu deiner echten Arbeit.
+
+```
+Starte den Kurs ab Schritt 5
+```
+
+Wer die ganze Leiter noch einmal von vorn gehen will: „starte den Kurs".
+
+**Zugabe:** Dieselben fünf Stufen aus einer anderen Rolle — Lena aus dem Marketing macht aus einem Briefing Kernbotschaften und daraus Kanaltexte.
+
+```
+starte den Marketing-Kurs
+```
+
+### 3. Optional: Exkurs — ein kleines Produkt-System
+
+Liegt nicht in diesem Ordner, sondern in einem älteren Stand dieses Repositories: [Branch `v1-drei-schichten`](https://github.com/andrezakm/AIAugmentedPM-Woche3/tree/v1-drei-schichten). Drei Skills machen aus rohem Kundenfeedback eine Produktentscheidung (Feedback-Cluster → Opportunity-Scorecard → Decision Brief), ein Agent orchestriert sie. Eigener Download (der Ordner heißt dann `AIAugmentedPM-Woche3-1-drei-schichten`), eigener Kurs mit „starte den Kurs". In Woche 5 begegnen dir diese Bausteine im großen System wieder.
+
+## Während eines Kurses
+
 - **weiter** sagen, um zum nächsten Schritt zu gehen
 - **überspringen** sagen, um einen Schritt zu überspringen
 - **stop** sagen, um den Kurs zu unterbrechen
@@ -56,15 +74,15 @@ Starte den Kurs ab Schritt 4
 |---|---|
 | `CLAUDE.md` | Projekt-Prinzipien, immer aktiv |
 | `README.md` | Diese Datei |
-| `.claude/skills/kurs/` | Kurspfad Product Management — Mikas Geschichte (`/kurs`) |
-| `.claude/skills/kurs-marketing/` | Kurspfad Marketing — Lenas Geschichte (`/kurs-marketing`) |
+| `.claude/skills/kurs/` | Mikas Leiter (`/kurs`) — optional, Einstieg ab Schritt 5 |
+| `.claude/skills/kurs-marketing/` | Lenas Leiter (`/kurs-marketing`) — Zugabe |
 | `.claude/skills/ausbauvarianten/` | Skill: aus einer Anforderung drei Umsetzungswege ableiten |
 | `.claude/skills/stories/` | Skill: aus einer Umsetzungsvariante User Stories ableiten |
 | `.claude/skills/botschaften/` | Skill: aus einem Briefing Kernbotschaften ableiten |
 | `.claude/skills/kanaltexte/` | Skill: aus einer Kernbotschaft Kanaltexte schreiben |
 | `.claude/agents/varianten-agent.md` | Agent: Anforderung → fertige Stories, wählt die Variante selbst |
 | `.claude/agents/kampagnen-agent.md` | Agent: Briefing → drei fertige Kanaltexte, wählt die Kernbotschaft selbst |
-| `.claude/skills/kurs-mcp/` | Optionales Zusatzmodul — externe Dienste einbinden (sag "starte den MCP-Kurs") |
+| `.claude/skills/kurs-mcp/` | MCP-Kurs — externe Dienste einbinden, gehört zur Konnektoren-Lektion (sag "starte den MCP-Kurs") |
 | `context/` | Wer NeoEmployee ist und welche Strategie dahintersteht |
 | `input/` | Beispiel-Inputs (`anforderung_status_update.md`, `briefing_marketing.md`) und `raw_feedback/` |
 | `scripts/` | Hier landen deine eigenen Skripte |
@@ -73,10 +91,6 @@ Starte den Kurs ab Schritt 4
 ## Modell
 
 Nimm ein starkes Modell — Sonnet oder Opus. Beide Agenten führen jeweils zwei Skills nacheinander aus; mit einem schwächeren Modell wird diese Kette leicht unscharf.
-
-## Weiterführend
-
-Die erste Fassung dieser Woche hatte ein größeres System: drei Analyse-Skills und einen Agenten, der sie orchestriert, samt Notizen darüber, was beim Bauen schiefging. Es liegt im Branch `v1-drei-schichten` dieses Repositories — für alle, die sehen wollen, wie ein größerer Agent aussieht. Für den Kurs brauchst du es nicht.
 
 ## Probleme?
 
