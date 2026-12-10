@@ -2,7 +2,7 @@
 
 Add On zu Woche 3 von AI Augmented PM — für alle, die tiefer gehen wollen.
 
-Drei Skills machen aus rohem Kundenfeedback eine begründete Produktentscheidung, ein Agent orchestriert sie. Du siehst hier an einem Stück, was die Leiter in Stufen zerlegt: einen echten Agenten, der mehrere Skills verkettet — mit allem, was dabei zu entscheiden ist und schiefgehen kann. In Woche 5 begegnen dir diese Bausteine im großen System wieder.
+Drei Skills machen aus rohem Kundenfeedback eine begründete Produktentscheidung, ein Agent orchestriert sie. Du siehst hier an einem Stück, was die Lektionen dieser Woche in Stufen zerlegen: einen echten Agenten, der mehrere Skills verkettet — mit allem, was dabei zu entscheiden ist und schiefgehen kann. In Woche 5 begegnen dir diese Bausteine im großen System wieder.
 
 Dieser Stand liegt im Branch `v1-drei-schichten` des Repositorys `AIAugmentedPM-Woche3`. Es ist eine frühere, größere Fassung von Woche 3. Den Hauptteil der Woche (MCP-Kurs, Agent und Regie mit Mika) findest du im Branch `main`.
 

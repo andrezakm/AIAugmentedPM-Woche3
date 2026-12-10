@@ -65,17 +65,17 @@ Sag "weiter" sobald alle drei Dateien in `output/` liegen.
 
 Öffne die drei Output-Dateien und beantworte für dich:
 
-**`output/01_clusters.md`**
+**`output/01_clusters_…md`**
 - Sind die Cluster trennscharf? Oder überlappen sie sich?
 - Sind die Belege echte Direktzitate oder Paraphrasen?
 - Gibt es Widersprüche im Feedback die der Synthesizer dokumentiert hat?
 
-**`output/02_scored.md`**
+**`output/02_scored_…md`**
 - Sind die Scores differenziert (nicht alle gleich)?
 - Sind die Begründungen rückverfolgbar auf `context/company.md` oder `context/strategy.md`?
 - Welcher Cluster hat den höchsten Gesamt-Score?
 
-**`output/03_decision_brief.md`**
+**`output/03_decision_brief_…md`**
 - Ist die Empfehlung eindeutig (BUILD / SKIP / MEHR DATEN)?
 - Gibt es konkrete Zahlen aus dem Feedback-Material?
 - Fehlt dir eine Sektion die du gerne hättest?
@@ -100,7 +100,7 @@ Editiere die Datei direkt. Dann starte den Agenten neu:
 
 > "Starte den pattern-decision"
 
-Vergleiche den neuen `output/03_decision_brief.md` mit dem alten. Was hat sich verändert?
+Vergleiche den neuen Decision Brief in `output/` mit dem alten. Am Zeitstempel im Dateinamen siehst du, welcher welcher ist. Was hat sich verändert?
 
 Sag "weiter" für Schritt 6.
 
@@ -187,4 +187,4 @@ Schreib deine Antworten auf — oder diskutiere sie direkt hier im Chat.
 
 ---
 
-**Woche 3 abgeschlossen.**
+**Add On abgeschlossen.**
