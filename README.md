@@ -8,7 +8,7 @@ Wer tief will, kann tief gehen: Am Ende der Woche gibt es zwei optionale Teile, 
 
 - Die Claude-Desktop-App mit dem Bereich Code. Ein Terminal brauchst du nicht.
 - Anmeldung mit deinem Claude-Konto.
-- Woche 1 und Woche 2 sind hilfreich, aber nicht zwingend.
+- Für Regie brauchst du „Die Kette 2: Vom Prompt zum Skill“ aus Woche 2. Alles andere aus Woche 1 und 2 ist hilfreich, aber nicht zwingend.
 
 ## Installation
 
@@ -38,7 +38,7 @@ Die übrigen Themen der Woche (Fernbedienung, Kommandos und Modi, Routinen, Clau
 In Woche 2 bist du mit Mika die ersten Stufen gegangen: **Prompt** (einmal im Chat fragen), **Skript** (die Bitte als Datei speichern), **Skill** (`/ausbauvarianten` und `/stories` von Hand verketten) und dein **eigener Skill**. Hier geht es mit den letzten beiden Stufen weiter:
 
 - **Schritt 5 — Agent:** Der `varianten-agent` verkettet `/ausbauvarianten` und `/stories` selbst und wählt dabei selbst eine Variante. Du bekommst nur die fertigen Stories — welche Variante gewählt wurde, siehst du nicht.
-- **Schritt 6 — Regie:** Dieselben zwei Skills, aber du siehst die Varianten und wählst selbst. Wie du diesen Ablauf als eigenen Skill aufschreibst, steht in der Lektion „Regie“.
+- **Schritt 6 — Regie:** Dieselben zwei Skills, aber du siehst die Varianten und wählst selbst. Wie du diesen Ablauf als eigenen Skill aufschreibst, steht in der Lektion „Optional: Regie – Skills orchestrieren“.
 - **Schritt 7 — Wo stehst du?** Drei Fragen zu deiner echten Arbeit.
 
 ```
@@ -74,7 +74,7 @@ Starte den Kurs ab Schritt 4
 | `.claude/agents/varianten-agent.md` | Agent: Anforderung → fertige Stories, wählt die Variante selbst |
 | `.claude/skills/kurs-mcp/` | MCP-Kurs — externe Dienste einbinden, gehört zur Konnektoren-Lektion (sag "starte den MCP-Kurs") |
 | `context/` | Wer NeoEmployee ist und welche Strategie dahintersteht |
-| `input/` | Beispiel-Input (`anforderung_status_update.md`) und `raw_feedback/` |
+| `input/` | Beispiel-Input (`anforderung_status_update.md`) und `raw_feedback/` (gehört zum Add On) |
 | `scripts/` | Hier landen deine eigenen Skripte |
 | `output/` | Platz für eigene Ergebnisse — die Kurs-Skills antworten im Chat und legen hier nichts ab |
 

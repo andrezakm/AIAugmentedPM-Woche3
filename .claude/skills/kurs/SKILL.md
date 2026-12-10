@@ -35,7 +35,7 @@ Beginne mit dieser Begrüßung, dann warte:
 **Willkommen zum Kurs — Woche 3**
 *AI-Augmented Product Management: Skills und Agenten*
 
-Diese Woche begleitest du Mika. Mika ist eine von zwei Leuten bei NeoEmployee, deren Job es ist, über alle Kundenprojekte hinweg nach wiederkehrenden Mustern zu suchen — das steht so in der Strategie der Firma. Diese Woche bekommt Mika eine neue Anforderung: aus einer groben Idee mehrere Umsetzungsvarianten machen — ohne KI, mit KI, und etwas dazwischen —, und daraus User Stories ableiten, die zusammenpassen. Eine User Story ist dabei ein einzelnes, kleines Stück Arbeit, geschrieben aus der Sicht der Person, die es später benutzt.
+Diese Woche begleitest du wieder Mika, die du aus Woche 2 kennst. Mika ist eine von zwei Leuten bei NeoEmployee, deren Job es ist, über alle Kundenprojekte hinweg nach wiederkehrenden Mustern zu suchen — das steht so in der Strategie der Firma. Diese Woche bekommt Mika eine neue Anforderung: aus einer groben Idee mehrere Umsetzungsvarianten machen — ohne KI, mit KI, und etwas dazwischen —, und daraus User Stories ableiten, die zusammenpassen. Eine User Story ist dabei ein einzelnes, kleines Stück Arbeit, geschrieben aus der Sicht der Person, die es später benutzt.
 
 An genau dieser einen Aufgabe erlebst du mit Mika fünf Stufen, wie KI dabei helfen kann:
 
@@ -140,7 +140,7 @@ Eine Datei lesen zu lassen wie in Schritt 2 funktioniert — aber jemand muss de
 
 Ohne weitere Angabe nimmt der Skill automatisch `input/anforderung_status_update.md` als Anforderung — genau die, die du schon kennst. Du bekommst wieder drei Varianten, diesmal unter den Überschriften `## Variante A — Ohne KI`, `## Variante B — Mit KI`, `## Variante C — Dazwischen` und `## Empfehlung` — jedes Mal exakt in dieser Form, egal wer den Skill aufruft.
 
-Öffne jetzt die Datei dahinter:
+Schau dir jetzt die Datei dahinter an. Sag dazu einfach zu Claude: *"Zeig mir die Datei."* Sie liegt hier:
 
 ```
 .claude/skills/ausbauvarianten/SKILL.md
@@ -224,7 +224,7 @@ Starte den varianten-agent mit input/anforderung_status_update.md.
 
 Falls dein Werkzeug den Agenten nicht kennt: Lies `.claude/agents/varianten-agent.md` und tu, was drinsteht.
 
-Schau dir an, was zurückkommt. Es sind fertige User Stories — inhaltlich dasselbe Ergebnis wie am Ende von Schritt 3. Aber diesmal hast du weder die drei Varianten gesehen noch mitbekommen, welche davon ausgewählt wurde. Der varianten-agent hat `/ausbauvarianten` und `/stories` intern selbst hintereinander ausgeführt, selbst eine Variante gewählt — und zeigt dir nur das Ende.
+Schau dir an, was zurückkommt. Es sind fertige User Stories — inhaltlich dasselbe Ergebnis wie am Ende von Schritt 3 (oder wie in Woche 2, falls du hier eingestiegen bist). Aber diesmal hast du weder die drei Varianten gesehen noch mitbekommen, welche davon ausgewählt wurde. Der varianten-agent hat `/ausbauvarianten` und `/stories` intern selbst hintereinander ausgeführt, selbst eine Variante gewählt — und zeigt dir nur das Ende.
 
 Frag jetzt direkt nach — und auch das dauert, eher länger als der Agent selbst, und kostet noch einmal Kontingent:
 
@@ -234,7 +234,7 @@ Welche Variante hast du gewählt, und warum?
 
 Die Antwort kommt — aber sie ist eine Rekonstruktion. Die Wahl wurde nirgends aufgeschrieben, nicht im Chat und nicht in einer Datei. Um sie zu begründen, muss dein Agent die Varianten noch einmal bilden — deshalb die Wartezeit. Ob das dieselbe Entscheidung ist wie beim ersten Mal, kannst du nicht prüfen. Genau das ist der Punkt: Welche der drei Varianten die richtige ist, ist eine wichtige Entscheidung — genauso wichtig wie die Stories selbst. Sie wurde getroffen, bevor du sie sehen konntest, und sie wurde nirgends festgehalten. Was unsichtbar läuft, ist nicht versteckt — es ist weg.
 
-**Das ist der Grund, warum Agenten für uns so nicht funktionieren: Sie lassen alles versteckt im Hintergrund laufen.**
+**Das ist der Preis: Bequemlichkeit gegen Kontrolle. Für einen Ablauf mit einer wichtigen Entscheidung in der Mitte passt ein Agent deshalb nicht.**
 
 *Autonomie kostet Sichtbarkeit — und die Sichtbarkeit war der Wert.*
 
@@ -323,9 +323,9 @@ Starte den Kurs ab Schritt [Nummer]
 
 Wenn du alle Schritte gemacht hast:
 
-**Glückwunsch — Woche 3 abgeschlossen.**
+**Glückwunsch — Mikas Kurs ist abgeschlossen.**
 
-Du hast heute eine einzige Aufgabe fünfmal gelöst und dabei erlebt, wie sich fünf Stufen von KI-Unterstützung wirklich anfühlen:
+Du hast eine einzige Aufgabe auf mehreren Stufen gelöst, einen Teil davon in Woche 2, und dabei erlebt, wie sich fünf Stufen von KI-Unterstützung wirklich anfühlen:
 
 - Wie ein einzelner Prompt im Chat schon reicht — für eine einmalige Frage
 - Wie Aufschreiben aus einem Zufallsergebnis ein wiederholbares macht
