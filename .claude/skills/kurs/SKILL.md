@@ -4,7 +4,7 @@ disable-model-invocation: true
 
 # Kurs: Woche 3 — Skills & Agents
 
-Willkommen in Woche 3. Du lernst heute die drei Schichten eines Claude-Code-Systems kennen und baust einen eigenen Analyse-Agenten. Der Kurs hat 7 Schritte. Du navigierst mit "weiter" (nächster Schritt) oder "Schritt X" (direkt springen).
+Willkommen im Add On von Woche 3. Du lernst die drei Schichten eines Claude-Code-Systems kennen und baust einen eigenen Skill dazu. Der Kurs hat 7 Schritte. Du navigierst mit "weiter" (nächster Schritt) oder "Schritt X" (direkt springen).
 
 ---
 
@@ -31,8 +31,8 @@ Sag "weiter" für Schritt 2.
 Schau dir jetzt die Struktur an:
 
 1. Lies `CLAUDE.md` — was definiert NeoEmployee als Qualitätsstandard?
-2. Öffne `.claude/skills/feedback-synthesizer/SKILL.md` — wie ist ein Skill aufgebaut?
-3. Öffne `.claude/agents/pattern-decision.md` — wie orchestriert ein Agent mehrere Skills? Daneben liegen zwei Geschwister: `pattern-minimal.md` (dasselbe in sechs Zeilen) und `pattern-agent.md` (die erste, kaputte Fassung — nur zum Anschauen, was in `fixes.md` dazu steht).
+2. Lass dir `.claude/skills/feedback-synthesizer/SKILL.md` zeigen (sag zu Claude: *"Zeig mir die Datei …"*) — wie ist ein Skill aufgebaut?
+3. Lass dir `.claude/agents/pattern-decision.md` zeigen — wie orchestriert ein Agent mehrere Skills? Daneben liegen zwei Geschwister: `pattern-minimal.md` (dasselbe in sechs Zeilen) und `pattern-agent.md` (die erste, kaputte Fassung — nur zum Anschauen, was in `fixes.md` dazu steht).
 
 Achte auf die Frontmatter-Felder (`allowed-tools`, `disable-model-invocation`, `name`, `description`). Diese kontrollieren was Claude darf und wie der Skill/Agent gefunden wird.
 
@@ -63,7 +63,7 @@ Sag "weiter" sobald alle drei Dateien in `output/` liegen.
 
 ## Schritt 4: Output beurteilen
 
-Öffne die drei Output-Dateien und beantworte für dich:
+Lass dir die drei Output-Dateien zeigen und beantworte für dich:
 
 **`output/01_clusters_…md`**
 - Sind die Cluster trennscharf? Oder überlappen sie sich?
@@ -88,7 +88,7 @@ Sag "weiter" für Schritt 5.
 
 ## Schritt 5: Decision Brief anpassen (Aufgabe a)
 
-Öffne `.claude/skills/decision-brief/SKILL.md`.
+Lass dir `.claude/skills/decision-brief/SKILL.md` zeigen.
 
 **Deine Aufgabe:** Füge mindestens eine neue Sektion zum Output-Format hinzu. Ideen:
 - **Risiken** — Was könnte schiefgehen? Was haben wir nicht geprüft?
@@ -96,7 +96,7 @@ Sag "weiter" für Schritt 5.
 - **Nächste Schritte** — Was müsste in den nächsten 2 Wochen passieren?
 - **Stakeholder-Auswirkungen** — Wen betrifft diese Entscheidung wie?
 
-Editiere die Datei direkt. Dann starte den Agenten neu:
+Sag Claude, was es im decision-brief ändern soll, zum Beispiel: *"Füge im decision-brief eine Sektion Risiken hinzu."* Dann starte den Agenten neu:
 
 > "Starte den pattern-decision"
 
@@ -112,11 +112,11 @@ Sag "weiter" für Schritt 6.
 
 Ein Skill ist eine Markdown-Datei die Claude Code sagt: *"Wenn du diesen Skill ausführst, verhalte dich genau so."* Er besteht aus:
 
-- **Frontmatter** (`---` Block oben): technische Metadaten — welche Tools der Skill nutzen darf (`allowed-tools`), ob Claude ihn direkt ausführen darf oder nur als Vorlage liest (`disable-model-invocation`)
+- **Frontmatter** (`---` Block oben): technische Metadaten — welche Tools der Skill nutzen darf (`allowed-tools`), ob Claude ihn von sich aus aufrufen darf oder nur, wenn du ihn startest (`disable-model-invocation`)
 - **Prompt-Inhalt**: Anweisungen, Vorgehen, Output-Format — alles was Claude beim Ausführen des Skills lesen soll
 
 **Warum liegt er unter `.claude/skills/name/SKILL.md`?**
-Claude Code lädt automatisch alle Dateien in `.claude/skills/` und macht sie als `/name` aufrufbar. Der Ordnername wird zum Befehl. `slack-importer/SKILL.md` → `/slack-importer`. Das Verzeichnis ist Teil des Projekts — wer das Projekt klont, bekommt die Skills mit. Skills sind geteilt, versioniert, reproduzierbar.
+Claude Code lädt automatisch alle Dateien in `.claude/skills/` und macht sie als `/name` aufrufbar. Der Ordnername wird zum Befehl. `slack-importer/SKILL.md` → `/slack-importer`. Das Verzeichnis ist Teil des Projekts — wer den Ordner herunterlädt, bekommt die Skills mit. Skills sind geteilt, versioniert, reproduzierbar.
 
 **Ohne diese Struktur:** Claude weiß nicht dass der Skill existiert. Er wird nicht aufrufbar.
 

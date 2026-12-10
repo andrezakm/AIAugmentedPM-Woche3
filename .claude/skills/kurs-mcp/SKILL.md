@@ -35,9 +35,9 @@ Ein MCP-Server stellt Claude eine Liste von **Tools** zur Verfügung. Claude wei
 mcp__ServerName__tool_name
 ```
 
-Zum Beispiel: `mcp__claude_ai_Slack__slack_read_channel`
+Zum Beispiel ein Tool, das einen Slack-Kanal liest. Wie es genau heißt, hängt von deiner App ab.
 
-Du musst diese Namen kennen wenn du einen Skill schreibst der MCP benutzt. Frag Claude Code jederzeit: *"Welche MCP-Tools habe ich gerade?"*
+Auswendig kennen musst du diese Namen nicht. Frag Claude Code jederzeit: *"Welche MCP-Tools habe ich gerade?"*
 
 Sag "weiter" für Schritt 2.
 
@@ -82,15 +82,15 @@ Claude Desktop hat eine eingebaute Bibliothek von **Konnektoren** — fertig kon
 **Prüfen, ob es geklappt hat:**
 > *"Welche MCP-Tools habe ich gerade?"* — oder den Befehl `/mcp` eingeben.
 
-Wenn du `mcp__claude_ai_Slack__*` oder ähnliches siehst — es funktioniert. Taucht ein Dienst nicht auf, ist er bei euch vermutlich nicht freigegeben. Dann lies die Schritte 5 bis 7 trotzdem durch.
+Nennt Claude dir einen Dienst als verbunden, funktioniert er. Taucht ein Dienst nicht auf, ist er bei euch vermutlich nicht freigegeben. Dann lies die Schritte 5 bis 7 trotzdem durch.
 
-Diese Konnektoren erkennst du am Präfix `claude_ai` im Tool-Namen.
+Wie die Tools genau heißen, kann je nach App unterschiedlich aussehen. Frag deshalb einfach Claude: *"Ist [Dienst] verbunden, und welche Tools habe ich dafür?"*
 
 Sag "weiter" für Schritt 4.
 
 ---
 
-## Schritt 4: Skill mit Account-Integration bauen
+## Schritt 4: Skill mit einem Konnektor bauen
 
 Das Muster ist in allen drei Fällen gleich:
 1. Prüfen ob die Integration verbunden ist
@@ -99,7 +99,7 @@ Das Muster ist in allen drei Fällen gleich:
 
 **Die Eleganz von MCP:** Du musst die technischen Tool-Namen nicht kennen. Claude sieht welche Verbindungen aktiv sind und wählt selbst die richtigen Tools. Du beschreibst einfach was du willst — den Rest erledigt Claude Code.
 
-Wähle einen der drei Dienste und folge dem jeweiligen Schritt:
+Wähle einen der drei Dienste und folge dem jeweiligen Schritt. Ist keiner davon bei euch freigegeben, nimm einen Konnektor, den du hast, und pass den Prompt aus Schritt 5 an: Ersetze Slack durch deinen Dienst und beschreibe, was der Skill dort lesen soll.
 - **Slack** → Schritt 5
 - **Gmail** → Schritt 6
 - **Google Calendar** → Schritt 7
@@ -114,7 +114,7 @@ Sag "weiter" für Schritt 5 (Slack).
 
 **Was der Skill tut:** Die letzten 5 Nachrichten eines Kanals lesen — Absender, Uhrzeit, ein Satz Zusammenfassung.
 
-**Verbindung prüfen:** Siehst du `mcp__claude_ai_Slack__slack_read_channel` in deinen verfügbaren Tools? Falls nicht: Schritt 3 wiederholen.
+**Verbindung prüfen:** Frag Claude: *"Ist Slack verbunden?"* Falls nicht: Schritt 3 wiederholen.
 
 **Skill bauen lassen — Prompt für Claude Code:**
 
@@ -131,7 +131,7 @@ Sag "weiter" für Schritt 6 (Gmail).
 
 **Was der Skill tut:** Die letzten 5 E-Mails im Posteingang — ausschließlich Betreffzeilen, Absender, Datum.
 
-**Verbindung prüfen:** Siehst du `mcp__claude_ai_Gmail__gmail_search_messages`?
+**Verbindung prüfen:** Frag Claude: *"Ist Gmail verbunden?"*
 
 **Skill bauen lassen — Prompt für Claude Code:**
 
@@ -148,7 +148,7 @@ Sag "weiter" für Schritt 7 (Google Calendar).
 
 **Was der Skill tut:** Die nächsten 5 Termine — Titel, Datum, Uhrzeit, Dauer.
 
-**Verbindung prüfen:** Siehst du `mcp__claude_ai_Google_Calendar__gcal_list_events`?
+**Verbindung prüfen:** Frag Claude: *"Ist Google Calendar verbunden?"*
 
 **Skill bauen lassen — Prompt für Claude Code:**
 
@@ -186,7 +186,7 @@ Plugins kommen aus einem Marketplace und sind vorgebaut — weniger Konfiguratio
 - Mehr Konfigurationsaufwand
 - Volle Kontrolle über Version und Verhalten
 
-**Weiterführend:** [docs.anthropic.com/de/claude-code/mcp](https://docs.anthropic.com/de/claude-code/mcp)
+**Weiterführend:** [code.claude.com/docs/de/mcp](https://code.claude.com/docs/de/mcp)
 
 ---
 
@@ -218,8 +218,8 @@ Sag "weiter" für Schritt 9 (Reflexion).
 
 Du hast heute:
 - Verstanden was MCP ist und wie Tool-Namen aufgebaut sind
-- Den Unterschied zwischen Account-Integrationen und lokalen Servern gelernt
-- Mindestens einen Skill gebaut der einen externen Dienst aufruft
+- Den Unterschied zwischen Konnektoren und lokalen Servern gelernt
+- Einen Skill gebaut oder durchgespielt, der einen externen Dienst aufruft
 - Die Breite des MCP-Ökosystems gesehen
 
 **Drei Fragen für deinen Kontext:**

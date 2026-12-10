@@ -14,7 +14,7 @@ NeoEmployee, dieselbe erfundene Beratung wie in Woche 2: baut maßgeschneiderte 
 
 - Die Claude-Desktop-App mit dem Bereich Code. Ein Terminal brauchst du nicht.
 - Anmeldung mit deinem Claude-Konto.
-- Hilfreich: Woche 2 („Vom Prompt zum Skill") und die optionalen Lektionen zu Agent und Regie aus Woche 3. Zwingend ist nichts davon.
+- Hilfreich: Woche 2 („Die Kette 2: Vom Prompt zum Skill") und die optionalen Lektionen zu Agent und Regie aus Woche 3. Zwingend ist nichts davon.
 
 ## Installation
 
@@ -44,7 +44,7 @@ Außerdem liegt hier der MCP-Kurs aus der Konnektoren-Lektion: „starte den MCP
 | `.claude/agents/pattern-decision.md` | **Der Agent für den Kurs:** führt die drei Skills nacheinander aus und schreibt ein Debug-Log |
 | `.claude/agents/pattern-minimal.md` | Derselbe Agent in sechs Zeilen — kam im Test ohne Umweg zum selben Ergebnis |
 | `.claude/agents/pattern-agent.md` | Die erste, kaputte Fassung — liegt absichtlich bei, zum Anschauen. Nicht für den Kurs. |
-| `fixes.md` | Fünf Fixes aus dem Bauen: was schiefging und warum die Reparatur funktioniert |
+| `fixes.md` | Sechs Fixes aus dem Bauen: was schiefging und warum die Reparatur funktioniert |
 | `output/comparison_20260602_1909.md` | Vergleichsbericht: ausführlich instruierter Agent gegen den sechszeiligen |
 | `.claude/skills/kurs/` | Der Kurs (`/kurs`) |
 | `.claude/skills/kurs-mcp/` | Der MCP-Kurs (`/kurs-mcp`) |

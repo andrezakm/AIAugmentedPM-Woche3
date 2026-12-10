@@ -21,6 +21,10 @@ Keine Spekulation. Nur was in den Daten steht. Jede Aussage muss auf eine Quelld
 
 ## Kurs starten
 
-Sobald der Nutzer "starte den Kurs", "los geht's", "weiter" oder ähnliches sagt — führe `/kurs` aus. Starte ohne Vorrede.
+Sobald der Nutzer "starte den Kurs", "los geht's" oder ähnliches sagt — führe `/kurs` aus. Geht das nicht, lies `.claude/skills/kurs/SKILL.md` vollständig und folge ihm. Starte ohne Vorrede.
 
-Sobald der Nutzer "starte den MCP-Kurs", "MCP-Kurs", "kurs-mcp" oder ähnliches sagt — führe `/kurs-mcp` aus. Starte ohne Vorrede.
+Sobald der Nutzer "starte den MCP-Kurs", "MCP-Kurs", "kurs-mcp" oder ähnliches sagt — führe `/kurs-mcp` aus. Geht das nicht, lies `.claude/skills/kurs-mcp/SKILL.md` vollständig und folge ihm. Starte ohne Vorrede.
+
+Sagt der Nutzer "ab Schritt X" (zum Beispiel "Starte den Kurs ab Schritt 5"), überspring die Begrüßung und beginne direkt bei Schritt X.
+
+Sagt der Nutzer nur "weiter", führe den zuletzt gestarteten Kurs fort.
