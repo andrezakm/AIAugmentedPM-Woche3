@@ -333,7 +333,7 @@ Jetzt zu dir. Drei Punkte:
 
 1. **Wo stehst du gerade, in deiner echten Arbeit?** Nicht bei Lena — bei dir. Tippst du deinem Agenten Fragen, die du eigentlich schon öfter gestellt hast? Hast du schon mal einen Prompt als Datei gespeichert? Rufst du schon einen Skill auf?
 2. **Was ist dein nächster Schritt von da aus — einer, nicht drei?** Nicht der ganze Weg bis Stufe 5. Ein einzelner, konkreter nächster Schritt.
-3. **Schreib ihn auf.** Hier in den Chat, oder auf einen Zettel — und bring ihn mit in die Office Hours.
+3. **Schreib ihn auf.** Hier in den Chat, oder auf einen Zettel — und bring ihn mit in den Call.
 
 Keine Stufe ist besser als eine andere. Es gibt hier kein „du solltest schon weiter sein" — nur die Frage, was dein nächster Schritt ist, von da, wo du gerade stehst. Wer diese Woche nur von Stufe 1 auf Stufe 2 kommt, hat genauso gewonnen wie jemand, der bis Stufe 5 kommt.
 
