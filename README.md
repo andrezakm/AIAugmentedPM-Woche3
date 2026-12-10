@@ -1,6 +1,6 @@
-# Exkurs: Ein kleines Produkt-System
+# Add On: Ein kleines Produkt-System
 
-Optionaler Exkurs in Woche 3 von AI Augmented PM — für alle, die tiefer gehen wollen.
+Add On zu Woche 3 von AI Augmented PM — für alle, die tiefer gehen wollen.
 
 Drei Skills machen aus rohem Kundenfeedback eine begründete Produktentscheidung, ein Agent orchestriert sie. Du siehst hier an einem Stück, was die Leiter in Stufen zerlegt: einen echten Agenten, der mehrere Skills verkettet — mit allem, was dabei zu entscheiden ist und schiefgehen kann. In Woche 5 begegnen dir diese Bausteine im großen System wieder.
 
@@ -12,7 +12,7 @@ NeoEmployee, dieselbe erfundene Beratung wie in Woche 2: baut maßgeschneiderte 
 
 ## Voraussetzungen
 
-- Claude Code — im Terminal, in Cursor oder in der Claude-Desktop-App mit Code-Reiter.
+- Die Claude-Desktop-App mit dem Bereich Code. Ein Terminal brauchst du nicht.
 - Anmeldung mit deinem Claude-Konto.
 - Hilfreich: Woche 2 („Vom Prompt zum Skill") und die optionalen Lektionen zu Agent und Regie aus Woche 3. Zwingend ist nichts davon.
 
@@ -21,7 +21,7 @@ NeoEmployee, dieselbe erfundene Beratung wie in Woche 2: baut maßgeschneiderte 
 1. Auf GitHub sicherstellen, dass oben links der Branch **`v1-drei-schichten`** ausgewählt ist (nicht `main`).
 2. Grüner **Code**-Button → **Download ZIP**, entpacken.
 3. Der Ordner heißt `AIAugmentedPM-Woche3-1-drei-schichten`. Öffne den, in dem direkt die Datei `CLAUDE.md` liegt.
-4. Claude Code in diesem Ordner starten.
+4. In der Claude-Desktop-App im Bereich Code eine neue Session starten und diesen Ordner wählen.
 
 ## Kurs starten
 
