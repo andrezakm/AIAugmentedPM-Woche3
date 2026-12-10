@@ -299,8 +299,6 @@ Jetzt drei Fragen — nimm dir wirklich einen Moment dafür:
 
 Keine Stufe ist besser als eine andere. Es geht nicht darum, wo du "sein solltest" — sondern darum, was dein nächster Schritt von da ist, wo du gerade stehst.
 
-**Zugabe:** Dieselben fünf Stufen gibt es noch einmal, mit einer Marketing-Aufgabe statt einem Status-Update. Sag "starte den Marketing-Kurs" oder tipp `/kurs-marketing`.
-
 ```
 ─────────────────────────────────────
 ⏹ Kurs abschließen

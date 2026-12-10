@@ -25,8 +25,6 @@ Keine Spekulation. Nur was in den Daten steht. Jede Aussage muss auf eine Quelld
 
 Sobald der Nutzer "starte den Kurs", "los geht's" oder ähnliches sagt — führe `/kurs` aus. Starte ohne Vorrede.
 
-Sobald der Nutzer "starte den Marketing-Kurs", "Marketing-Kurs" oder ähnliches sagt — führe `/kurs-marketing` aus. Starte ohne Vorrede.
-
 Sobald der Nutzer "starte den MCP-Kurs", "kurs-mcp" oder ähnliches sagt — führe `/kurs-mcp` aus. Starte ohne Vorrede.
 
 Sagt der Nutzer nur "weiter", führe den zuletzt gestarteten Kurs fort.

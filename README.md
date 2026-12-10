@@ -47,12 +47,6 @@ Starte den Kurs ab Schritt 5
 
 Wer alle fünf Stufen noch einmal von vorn gehen will: „starte den Kurs".
 
-**Zugabe:** Dieselben fünf Stufen aus einer anderen Rolle — Lena aus dem Marketing macht aus einem Briefing Kernbotschaften und daraus Kanaltexte.
-
-```
-starte den Marketing-Kurs
-```
-
 ### 3. Add On: ein kleines Produkt-System
 
 Liegt nicht in diesem Ordner, sondern in einem älteren Stand dieses Repositories: [Branch `v1-drei-schichten`](https://github.com/andrezakm/AIAugmentedPM-Woche3/tree/v1-drei-schichten). Drei Skills machen aus rohem Kundenfeedback eine Produktentscheidung (Feedback-Cluster → Opportunity-Scorecard → Decision Brief), ein Agent orchestriert sie. Eigener Download (der Ordner heißt dann `AIAugmentedPM-Woche3-1-drei-schichten`), eigener Kurs mit „starte den Kurs". In Woche 5 begegnen dir diese Bausteine im großen System wieder.
@@ -75,22 +69,18 @@ Starte den Kurs ab Schritt 4
 | `CLAUDE.md` | Projekt-Prinzipien, immer aktiv |
 | `README.md` | Diese Datei |
 | `.claude/skills/kurs/` | Mikas Kurs (`/kurs`) — optional, Einstieg ab Schritt 5 |
-| `.claude/skills/kurs-marketing/` | Lenas Kurs (`/kurs-marketing`) — Zugabe |
 | `.claude/skills/ausbauvarianten/` | Skill: aus einer Anforderung drei Umsetzungswege ableiten |
 | `.claude/skills/stories/` | Skill: aus einer Umsetzungsvariante User Stories ableiten |
-| `.claude/skills/botschaften/` | Skill: aus einem Briefing Kernbotschaften ableiten |
-| `.claude/skills/kanaltexte/` | Skill: aus einer Kernbotschaft Kanaltexte schreiben |
 | `.claude/agents/varianten-agent.md` | Agent: Anforderung → fertige Stories, wählt die Variante selbst |
-| `.claude/agents/kampagnen-agent.md` | Agent: Briefing → drei fertige Kanaltexte, wählt die Kernbotschaft selbst |
 | `.claude/skills/kurs-mcp/` | MCP-Kurs — externe Dienste einbinden, gehört zur Konnektoren-Lektion (sag "starte den MCP-Kurs") |
 | `context/` | Wer NeoEmployee ist und welche Strategie dahintersteht |
-| `input/` | Beispiel-Inputs (`anforderung_status_update.md`, `briefing_marketing.md`) und `raw_feedback/` |
+| `input/` | Beispiel-Input (`anforderung_status_update.md`) und `raw_feedback/` |
 | `scripts/` | Hier landen deine eigenen Skripte |
 | `output/` | Platz für eigene Ergebnisse — die Kurs-Skills antworten im Chat und legen hier nichts ab |
 
 ## Modell
 
-Nimm ein starkes Modell — Sonnet oder Opus. Beide Agenten führen jeweils zwei Skills nacheinander aus; mit einem schwächeren Modell wird diese Kette leicht unscharf.
+Nimm ein starkes Modell — Sonnet oder Opus. Der varianten-agent führt zwei Skills nacheinander aus; mit einem schwächeren Modell wird diese Kette leicht unscharf.
 
 ## Probleme?
 
