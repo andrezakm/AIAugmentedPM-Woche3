@@ -33,7 +33,7 @@ Was MCP ist, wann MCP und wann direkter API-Zugriff, Konnektoren in der Desktop-
 
 Die übrigen Themen der Woche (Fernbedienung, Kommandos und Modi, Routinen, Claude Design) brauchen keinen Kurs — dafür gibt es Lektion und Video.
 
-### 2. Optional: Agent und Regie — Mikas Leiter ab Schritt 5
+### 2. Optional: Agent und Regie — Mikas Kurs ab Schritt 5
 
 In Woche 2 bist du mit Mika die ersten Stufen gegangen: **Prompt** (einmal im Chat fragen), **Skript** (die Bitte als Datei speichern), **Skill** (`/ausbauvarianten` und `/stories` von Hand verketten) und dein **eigener Skill**. Hier geht es mit den letzten beiden Stufen weiter:
 
@@ -45,7 +45,7 @@ In Woche 2 bist du mit Mika die ersten Stufen gegangen: **Prompt** (einmal im Ch
 Starte den Kurs ab Schritt 5
 ```
 
-Wer die ganze Leiter noch einmal von vorn gehen will: „starte den Kurs".
+Wer alle fünf Stufen noch einmal von vorn gehen will: „starte den Kurs".
 
 **Zugabe:** Dieselben fünf Stufen aus einer anderen Rolle — Lena aus dem Marketing macht aus einem Briefing Kernbotschaften und daraus Kanaltexte.
 
@@ -74,8 +74,8 @@ Starte den Kurs ab Schritt 4
 |---|---|
 | `CLAUDE.md` | Projekt-Prinzipien, immer aktiv |
 | `README.md` | Diese Datei |
-| `.claude/skills/kurs/` | Mikas Leiter (`/kurs`) — optional, Einstieg ab Schritt 5 |
-| `.claude/skills/kurs-marketing/` | Lenas Leiter (`/kurs-marketing`) — Zugabe |
+| `.claude/skills/kurs/` | Mikas Kurs (`/kurs`) — optional, Einstieg ab Schritt 5 |
+| `.claude/skills/kurs-marketing/` | Lenas Kurs (`/kurs-marketing`) — Zugabe |
 | `.claude/skills/ausbauvarianten/` | Skill: aus einer Anforderung drei Umsetzungswege ableiten |
 | `.claude/skills/stories/` | Skill: aus einer Umsetzungsvariante User Stories ableiten |
 | `.claude/skills/botschaften/` | Skill: aus einem Briefing Kernbotschaften ableiten |

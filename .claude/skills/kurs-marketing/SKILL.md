@@ -337,7 +337,7 @@ Jetzt zu dir. Drei Punkte:
 
 Keine Stufe ist besser als eine andere. Es gibt hier kein „du solltest schon weiter sein" — nur die Frage, was dein nächster Schritt ist, von da, wo du gerade stehst. Wer diese Woche nur von Stufe 1 auf Stufe 2 kommt, hat genauso gewonnen wie jemand, der bis Stufe 5 kommt.
 
-**Zugabe:** Dieselbe Leiter gibt es noch einmal, diesmal mit einer Aufgabe aus dem Product Management. Sag „starte den Kurs" oder tipp `/kurs`.
+**Zugabe:** Dieselben fünf Stufen gibt es noch einmal, diesmal mit einer Aufgabe aus dem Product Management. Sag „starte den Kurs" oder tipp `/kurs`.
 
 ```
 ─────────────────────────────────────
