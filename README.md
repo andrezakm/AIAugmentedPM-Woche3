@@ -38,7 +38,7 @@ Die übrigen Themen der Woche (Fernbedienung, Kommandos und Modi, Routinen, Clau
 In Woche 2 bist du mit Mika die ersten Stufen gegangen: **Prompt** (einmal im Chat fragen), **Skript** (die Bitte als Datei speichern), **Skill** (`/ausbauvarianten` und `/stories` von Hand verketten) und dein **eigener Skill**. Hier geht es mit den letzten beiden Stufen weiter:
 
 - **Schritt 5 — Agent:** Der `varianten-agent` verkettet `/ausbauvarianten` und `/stories` selbst und wählt dabei selbst eine Variante. Du bekommst nur die fertigen Stories — welche Variante gewählt wurde, siehst du nicht.
-- **Schritt 6 — Regie:** Dieselben zwei Skills, aber du siehst die Varianten, wählst selbst und schreibst diesen Ablauf am Ende als eigenen Skill auf.
+- **Schritt 6 — Regie:** Dieselben zwei Skills, aber du siehst die Varianten und wählst selbst. Wie du diesen Ablauf als eigenen Skill aufschreibst, steht in der Lektion „Regie“.
 - **Schritt 7 — Wo stehst du?** Drei Fragen zu deiner echten Arbeit.
 
 ```

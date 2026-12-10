@@ -295,7 +295,7 @@ Jetzt drei Fragen — nimm dir wirklich einen Moment dafür:
 
 1. **Wo stehst du gerade** in deiner echten Arbeit — nicht in diesem Kurs, sondern bei dem, was du diese Woche wirklich tust?
 2. **Was ist dein nächster Schritt** von da aus — genau einer, nicht drei?
-3. **Schreib ihn auf** — hier in den Chat oder auf einen Zettel — und bring ihn in die Office Hours mit.
+3. **Schreib ihn auf** — hier in den Chat oder auf einen Zettel — und bring ihn in den Call mit.
 
 Keine Stufe ist besser als eine andere. Es geht nicht darum, wo du "sein solltest" — sondern darum, was dein nächster Schritt von da ist, wo du gerade stehst.
 
