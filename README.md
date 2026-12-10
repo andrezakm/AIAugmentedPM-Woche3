@@ -2,11 +2,11 @@
 
 Diese Woche geht es um das Handwerk rund um Claude Code: wie Claude an deine Mails, Kalender, Tickets und Dokumente kommt (Konnektoren, MCP), wie du eine Session von unterwegs steuerst, welche eingebauten Befehle den Alltag ausmachen, was regelmäßig von allein laufen kann und wie alles nach deiner Firma aussieht. Die Lektionen dazu stehen auf der Lernplattform. In diesem Ordner liegen die Kurse zum Mitmachen — ein Ordner für die ganze Woche.
 
-Wer tief will, kann tief gehen: Am Ende der Woche gibt es zwei optionale Teile. Beide sind auf der Lernplattform im Titel mit „Optional" markiert.
+Wer tief will, kann tief gehen: Am Ende der Woche gibt es zwei optionale Teile, Agent und Regie, auf der Lernplattform im Titel mit „Optional" markiert. Dazu kommt das Add On.
 
 ## Voraussetzungen
 
-- Claude Code — egal ob im Terminal, in Cursor oder in der Claude-Desktop-App mit Code-Reiter. Alle drei sind dasselbe Werkzeug, nur mit anderer Oberfläche.
+- Die Claude-Desktop-App mit dem Bereich Code. Ein Terminal brauchst du nicht.
 - Anmeldung mit deinem Claude-Konto.
 - Woche 1 und Woche 2 sind hilfreich, aber nicht zwingend.
 
@@ -17,7 +17,7 @@ Wer tief will, kann tief gehen: Am Ende der Woche gibt es zwei optionale Teile. 
    - **Windows:** Rechtsklick auf die Datei → **"Alle extrahieren"**.
    - **Mac:** Doppelklick genügt.
 3. Den entpackten Ordner öffnen — den, in dem direkt die Datei `CLAUDE.md` liegt, nicht eine Ebene darüber.
-4. Claude Code in diesem Ordner starten — im Terminal mit dem Befehl `claude`, in Cursor über das eingebaute Terminal genauso, oder in der Claude-Desktop-App über den Code-Reiter.
+4. In der Claude-Desktop-App im Bereich Code eine neue Session starten und diesen Ordner wählen.
 
 ## Was in diesem Ordner liegt — in der Reihenfolge der Woche
 
@@ -29,7 +29,7 @@ Gehört zur Lektion „Claude verbinden, Context sammeln: Konnektoren, MCPs, Pyt
 starte den MCP-Kurs
 ```
 
-Was MCP ist, wann MCP und wann direkter API-Zugriff, Konnektoren in der Desktop-App, ein eigener Skill, der auf Slack, Gmail oder deinen Kalender zugreift, und wie man einen MCP-Server direkt konfiguriert. In Firmenumgebungen ist oft nicht alles freigegeben — dann lies die Schritte trotzdem durch, das Muster bleibt dasselbe.
+Was MCP ist, wann MCP und wann direkter API-Zugriff, Konnektoren in der Desktop-App, ein eigener Skill, der auf Slack, Gmail oder deinen Kalender zugreift, und wie man einen MCP-Server direkt konfiguriert. Welche Konnektoren du nutzen kannst, hängt davon ab, was bei euch im Team freigegeben ist. Nimm, was da ist, und lies die übrigen Schritte trotzdem durch: Das Muster bleibt dasselbe.
 
 Die übrigen Themen der Woche (Fernbedienung, Kommandos und Modi, Routinen, Claude Design) brauchen keinen Kurs — dafür gibt es Lektion und Video.
 
@@ -53,7 +53,7 @@ Wer die ganze Leiter noch einmal von vorn gehen will: „starte den Kurs".
 starte den Marketing-Kurs
 ```
 
-### 3. Optional: Exkurs — ein kleines Produkt-System
+### 3. Add On: ein kleines Produkt-System
 
 Liegt nicht in diesem Ordner, sondern in einem älteren Stand dieses Repositories: [Branch `v1-drei-schichten`](https://github.com/andrezakm/AIAugmentedPM-Woche3/tree/v1-drei-schichten). Drei Skills machen aus rohem Kundenfeedback eine Produktentscheidung (Feedback-Cluster → Opportunity-Scorecard → Decision Brief), ein Agent orchestriert sie. Eigener Download (der Ordner heißt dann `AIAugmentedPM-Woche3-1-drei-schichten`), eigener Kurs mit „starte den Kurs". In Woche 5 begegnen dir diese Bausteine im großen System wieder.
 

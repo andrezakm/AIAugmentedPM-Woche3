@@ -4,7 +4,7 @@ disable-model-invocation: true
 
 # Kurs: MCP — Externe Dienste in Skills einbinden
 
-Willkommen. Du lernst heute was MCP ist, wann du es einsetzt, und wie du einen Skill baust der echte externe Dienste aufruft. Der Kurs hat 8 Schritte. Du navigierst mit "weiter" (nächster Schritt) oder "Schritt X" (direkt springen).
+Willkommen. Du lernst heute was MCP ist, wann du es einsetzt, und wie du einen Skill baust der echte externe Dienste aufruft. Der Kurs hat 9 Schritte. Du navigierst mit "weiter" (nächster Schritt) oder "Schritt X" (direkt springen).
 
 ---
 
@@ -73,22 +73,16 @@ Claude Desktop hat eine eingebaute Bibliothek von **Konnektoren** — fertig kon
 
 **Wie aktivieren:**
 
-1. Claude Desktop öffnen → **Einstellungen** → **Connections**
+1. Claude Desktop öffnen → **Einstellungen** → **Konnektoren**
 2. Dienst suchen und per Browser-Login autorisieren
+3. Im Bereich Code eine neue Session starten. Der Konnektor steht dann auch hier zur Verfügung.
 
-**Wichtig — zwei verschiedene Status:**
+**Welche Konnektoren du nutzen kannst,** hängt davon ab, was bei euch im Team freigegeben ist. Nimm, was da ist.
 
-| Anzeige | Bedeutung |
-|---------|-----------|
-| **"Konfigurieren"** | Einmalig autorisieren → danach auch in Claude Code CLI verfügbar |
-| **"Verbunden"** | Nur im Desktop verwendbar — in der CLI **nicht** verfügbar |
+**Prüfen, ob es geklappt hat:**
+> *"Welche MCP-Tools habe ich gerade?"* — oder den Befehl `/mcp` eingeben.
 
-Wenn ein Konnektor nur "Verbunden" zeigt, musst du ihn separat für die CLI einrichten (→ Schritt 8).
-
-**Prüfen ob es in der CLI geklappt hat:**
-> *"Welche MCP-Tools habe ich gerade?"*
-
-Wenn du `mcp__claude_ai_Slack__*` oder ähnliches siehst — es funktioniert.
+Wenn du `mcp__claude_ai_Slack__*` oder ähnliches siehst — es funktioniert. Taucht ein Dienst nicht auf, ist er bei euch vermutlich nicht freigegeben. Dann lies die Schritte 5 bis 7 trotzdem durch.
 
 Diese Konnektoren erkennst du am Präfix `claude_ai` im Tool-Namen.
 
@@ -167,29 +161,15 @@ Sag "weiter" für Schritt 8.
 
 ---
 
-## Schritt 8: MCP-Server direkt konfigurieren
+## Schritt 8: MCP-Server direkt einrichten (Hintergrund)
 
-Wenn ein Konnektor in der Desktop-App nur "Verbunden" zeigt oder ein Dienst gar nicht in der Bibliothek ist, kannst du einen MCP-Server direkt in der CLI einrichten — unabhängig vom Desktop.
+Dieser Schritt ist Hintergrund: gut zu wissen, was es gibt, wenn es einmal keinen Konnektor gibt.
 
-**Der direkte Weg: `/mcp add`**
+Wenn ein Dienst gar nicht in der Bibliothek ist, gibt es oft trotzdem einen MCP-Server, den der Hersteller oder die Community anbietet. Den richtet man direkt in Claude Code ein, am einfachsten, indem man Claude darum bittet:
 
-```
-/mcp add
-```
+> *"Richte mir den MCP-Server für [Dienst] ein."*
 
-Claude Code führt dich durch die Konfiguration: Transporttyp, Server-URL oder Paketname, Authentifizierung.
-
-Alternativ über die Kommandozeile — Beispiel für einen HTTP-Server:
-
-```
-claude mcp add --transport http notion https://mcp.notion.com/mcp
-```
-
-Oder mit API-Key als Umgebungsvariable:
-
-```
-claude mcp add --transport stdio --env AIRTABLE_API_KEY=DEIN_KEY airtable -- npx -y airtable-mcp-server
-```
+Meist braucht es dafür einen Zugangsschlüssel des Dienstes und in Firmen eine Freigabe der IT. Einen Zugangsschlüssel schreibst du nie in den Chat.
 
 **Alternative: `/plugin install`**
 Für Dienste bei denen ein fertiges Plugin-Bundle existiert (MCP-Server + Skills + Hooks zusammen):

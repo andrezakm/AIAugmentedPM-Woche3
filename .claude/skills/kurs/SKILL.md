@@ -339,4 +339,4 @@ Keine dieser Stufen ist besser als eine andere. Wer diese Woche nur einen Schrit
 
 > **Die Antwort auf versteckte Agenten ist nicht "keine Agenten" — sondern Regie: dieselben Bausteine, aber mit sichtbaren Einstiegspunkten.**
 
-Bis Woche 4.
+Bis Woche 4, nach der Pause.
