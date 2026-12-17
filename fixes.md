@@ -2,7 +2,7 @@
 
 ## Ausgangslage
 
-Zwei Agenten — `pattern-agent.md` (defekt) und `pattern-decision.md` (gefixt) — lösen dieselbe Aufgabe.
+Zwei Agenten — `pattern-agent.md` (erste Fassung) und `pattern-decision.md` (repariert) — lösen dieselbe Aufgabe.
 Der Vergleich zeigt, was schiefging und warum die Fixes funktionieren.
 
 ---

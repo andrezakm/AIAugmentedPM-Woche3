@@ -43,7 +43,7 @@ Außerdem liegt hier der MCP-Kurs aus der Konnektoren-Lektion: „starte den MCP
 | `.claude/skills/decision-brief/` | Skill: Scorecard → Einseiter mit Empfehlung BUILD, SKIP oder MEHR DATEN |
 | `.claude/agents/pattern-decision.md` | **Der Agent für den Kurs:** führt die drei Skills nacheinander aus und schreibt ein Debug-Log |
 | `.claude/agents/pattern-minimal.md` | Derselbe Agent in sechs Zeilen — kam im Test ohne Umweg zum selben Ergebnis |
-| `.claude/agents/pattern-agent.md` | Die erste, kaputte Fassung — liegt absichtlich bei, zum Anschauen. Nicht für den Kurs. |
+| `.claude/agents/pattern-agent.md` | Die erste Fassung, mit zwei technischen Fehlern, die `fixes.md` erklärt. Liegt zum Vergleich bei, der Kurs startet `pattern-decision`. |
 | `fixes.md` | Sechs Fixes aus dem Bauen: was schiefging und warum die Reparatur funktioniert |
 | `output/comparison_20260602_1909.md` | Vergleichsbericht: ausführlich instruierter Agent gegen den sechszeiligen |
 | `.claude/skills/kurs/` | Der Kurs (`/kurs`) |

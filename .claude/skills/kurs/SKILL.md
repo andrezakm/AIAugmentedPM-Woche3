@@ -32,7 +32,7 @@ Schau dir jetzt die Struktur an:
 
 1. Lies `CLAUDE.md` — was definiert NeoEmployee als Qualitätsstandard?
 2. Lass dir `.claude/skills/feedback-synthesizer/SKILL.md` zeigen (sag zu Claude: *"Zeig mir die Datei …"*) — wie ist ein Skill aufgebaut?
-3. Lass dir `.claude/agents/pattern-decision.md` zeigen — wie orchestriert ein Agent mehrere Skills? Daneben liegen zwei Geschwister: `pattern-minimal.md` (dasselbe in sechs Zeilen) und `pattern-agent.md` (die erste, kaputte Fassung — nur zum Anschauen, was in `fixes.md` dazu steht).
+3. Lass dir `.claude/agents/pattern-decision.md` zeigen — wie orchestriert ein Agent mehrere Skills? Daneben liegen zwei Geschwister: `pattern-minimal.md` (dasselbe in sechs Zeilen) und `pattern-agent.md` (die erste Fassung, mit zwei technischen Fehlern; was sich geändert hat, steht in `fixes.md`).
 
 Achte auf die Frontmatter-Felder (`allowed-tools`, `disable-model-invocation`, `name`, `description`). Diese kontrollieren was Claude darf und wie der Skill/Agent gefunden wird.
 
